@@ -18,4 +18,4 @@
 **Example:**  
 [https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC1:-Add-New-Item-to-Inventory](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC1:-Add-New-Item-to-Inventory)
 
-
+Once finished, add URL to [Use Case Page on Wiki](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/Uses-Cases)
