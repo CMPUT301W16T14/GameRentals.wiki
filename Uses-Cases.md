@@ -1,2 +1,2 @@
-[UC0x.0x: Use Case Template](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-0x.0x---Use-Case-Template)
+[UC0x.0x: Use Case Template](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-0x.0x---Use-Case-Template)  
 [UC01.01: Owner Add Game to list](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC01.01-Owner-Add-Game-to-list)
