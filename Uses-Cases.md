@@ -2,3 +2,4 @@
 [UC01.01: Owner Add Game to list](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC01.01-Owner-Add-Game-to-list)  
 [UC01.02: Owner View List of Games](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC01.02-Owner-View-list-of-Games)  
 [UC01.04: Owner Edit Game](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC01.04-Owner-Edit-Game)  
+[UC01.05: Owner Delete Game From List](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC01.05-Owner-Delete-Game-From-List)  
