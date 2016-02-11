@@ -1,14 +1,23 @@
 UC 05.04.01
 Use Case Name: ViewListOfMyGamesWithBids
+
 Participating Actors: owner
+
 Goal: As an owner, I want to view a list of my things with bids.
+
 Trigger: Owner chooses 'View List Of My Games With Bids' button in main activity
+
 Precondition: User is logged in.
+
 Postcondition: System will show the list of user's games with bids 
+
 Basic Flow:
 1. Owner chooses 'View List Of My Games With Bids' button
+
 2. System starts a new activity and shows the list of user's games with bids
+
 Test Cases:
+
 public void testViewListOfMyGameWithBids(){
         User owner = new User();
         GameList gameList = new GameList();
@@ -21,4 +30,5 @@ public void testViewListOfMyGameWithBids(){
         }
     }
 Definitions(if any):
+
 Bidding list is the list that stores all the games user bid. It has status, game, monetary rate as private data. Bidding list also has getStatus(), setStatus(), getGame(), setGame(), AddBid(), DeleteBid() as methods. 
