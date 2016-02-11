@@ -16,7 +16,7 @@
 [UC05.04: Bidding: Offline Behaviour]  
 [UC05.05: Bidding: Offline Behaviour]  
 [UC05.06: Bidding: Offline Behaviour]  
-[UC05.07: Bidding: Rejecting Bid Offer](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.07-Owner-Declining-a-Bid)  
+[UC05.07: Bidding: Rejecting Bid Offer](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.07-Owner-Rejecting-Bid-Offer)  
 [UC06.01: Borrowing: Offline Behaviour]  
 [UC06.02: Borrowing: Offline Behaviour]  
 [UC07.01: Returning: Owner's Item Being Returned](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-07.01.01-Returned-Item)    
