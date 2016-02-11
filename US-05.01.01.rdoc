@@ -1,4 +1,4 @@
-US 05.01.01
+(({(({}))}))US 05.01.01
 Use Case Name:BidForAvailableGame
 Participating Actors:Borrower
 Goal:Bid for an available game, with a monetary rate (in dollars per hour).
