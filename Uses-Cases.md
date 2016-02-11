@@ -19,5 +19,5 @@
 [UC05.07: Bidding: Offline Behaviour]  
 [UC06.01: Borrowing: Offline Behaviour]  
 [UC06.02: Borrowing: Offline Behaviour]  
-[UC01.01: Returning: Offline Behaviour]  
+[UC07.01: Returning: Offline Behaviour]  
 [UC08.01: Offline Behaviour: Offline Behaviour](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC08.01-Offline-Behaviour)
