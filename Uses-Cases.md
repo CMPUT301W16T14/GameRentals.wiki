@@ -18,6 +18,6 @@
 [UC05.06: Bidding: Accepting Bid Offer](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC05.06-Accepting-Bid-Offer)  
 [UC05.07: Bidding: Rejecting Bid Offer](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.07-Owner-Rejecting-Bid-Offer)  
 [UC06.01: Borrowing: View Games Borrowed](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-06.01.01-View-Games-Borrowed)  
-[UC06.02: Borrowing: View Games Lent Out](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-06.02.01-View-Games-Lent-Out)
+[UC06.02: Borrowing: View Games Lent Out](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-06.02.01-View-Games-Lent-Out)  
 [UC07.01: Returning: Owner's Item Being Returned](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-07.01.01-Returned-Item)    
 [UC08.01: Offline Behaviour: Offline Behaviour](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC08.01-Offline-Behaviour)
