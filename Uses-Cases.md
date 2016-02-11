@@ -11,7 +11,7 @@
 [UC04.01: Searching: Specify Search Terms](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/US-04.01.01-Specify-Search-Terms)    
 [UC04.02: Searching: Offline Behaviour]  
 [UC05.01: Bidding: Offline Behaviour](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.01.01)  
-[UC05.02: Bidding: Offline Behaviour](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.02.01) 
+[UC05.02: Bidding: Offline Behaviour](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.02.01)  
 [UC05.03: Bidding: Offline Behaviour](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.03.01)  
 [UC05.04: Bidding: Offline Behaviour](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.04.01)  
 [UC05.05: Bidding: Offline Behaviour](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.05.01)   
