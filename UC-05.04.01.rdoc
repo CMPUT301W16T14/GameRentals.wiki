@@ -21,4 +21,4 @@ public void testViewListOfMyGameWithBids(){
         }
     }
 Definitions(if any):
-Bidding list is the list that stores all the games user bidded. It has status, game, monetary rate as private data. Bidding list also has getStatus(), setStatus(), getGame(), setGame(), AddBid(), DeleteBid() as methods. 
+Bidding list is the list that stores all the games user bid. It has status, game, monetary rate as private data. Bidding list also has getStatus(), setStatus(), getGame(), setGame(), AddBid(), DeleteBid() as methods. 
