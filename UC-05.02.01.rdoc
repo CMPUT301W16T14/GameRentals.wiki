@@ -1,13 +1,20 @@
 UC 05.02.01
 Use Case Name: ViewListOfBiddedGames
-Participating Actors:borrwer
-Goal: View a list of things I have bidded on that are pending, each thing with its description, owner username, and my bid.
-Trigger: choose the 'View List Of Bidded Games' button in main activity.
+
+Participating Actors:borrower
+
+Goal: View a list of things I have bid on that are pending, each thing with its description, owner username, and my bid.
+
+Trigger: choose the 'View List Of Bid Games' button in main activity.
+
 Precondition: User is logged in
+
 Postcondition: System show the list of the bid games
+
 Basic Flow:
 1. User chooses the 'View List of Bid Games' button
 2. System starts a new activity and shows the list of the bid games with its description, owner username and borrower's bid. 
+
 Test Cases:
     public void testViewOfBiddedGames(){
         Game game = new Game();
@@ -18,4 +25,5 @@ Test Cases:
         assertEquals(biddinglist.getGame().getOwner(),game.getOwner());
     }
 Definitions(if any):
+
 Bidding list is the list that stores all the games user bid. It has status, game, monetary rate as private data. Bidding list also has getStatus(), setStatus(), getGame(), setGame(), AddBid(), DeleteBid() as methods. 
