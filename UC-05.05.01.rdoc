@@ -34,4 +34,5 @@ Test Cases:
 Definitions(if any):
 
 Bidding list is the list that stores all the games user bid. It has status, game, monetary rate as private data. Bidding list also has getStatus(), setStatus(), getGame(), setGame(), AddBid(), DeleteBid() as methods. 
+
 A GameList is an Object containing a list of Game Objects and an owner. It will have methods such as addGame, removeGame, getGame, hasGame, setOwner, getOwner.
