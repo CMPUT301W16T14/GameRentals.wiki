@@ -4,7 +4,7 @@ Participating Actors:Borrower
 Goal:Bid for an available game, with a monetary rate (in dollars per hour).
 Trigger: User chooses an available game
 Precondition: 1. User is logged in
-			  2. There is at least one available game in the list.  
+	      2. There is at least one available game in the list.  
 Postcondition: The game is added to the borrower's bidding list.
 Basic Flow:
 1. User chooses one of the available games from the list.
