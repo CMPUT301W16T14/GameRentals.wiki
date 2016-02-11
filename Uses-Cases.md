@@ -3,13 +3,12 @@
 [UC01.02: Things: Owner View List of Games](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC01.02-Owner-View-list-of-Games)  
 [UC01.03: Things: Owner View Selected Game](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC01.03-Owner-View-Selected-Game)  
 [UC01.04: Things: Owner Edit Game](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC01.04-Owner-Edit-Game)  
-[UC01.05: Things: Owner Delete Game From List](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC01.05-Owner-Delete-Game-From-List)  
-[UC04.01: Specify Search Terms](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/US-04.01.01-Specify-Search-Terms)  
+[UC01.05: Things: Owner Delete Game From List](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC01.05-Owner-Delete-Game-From-List)   
 [UC02.01: Status: Offline Behaviour]  
 [UC03.01: User Profile: Offline Behaviour]  
 [UC03.02: User Profile: Offline Behaviour]  
 [UC03.03: User Profile: Offline Behaviour]  
-[UC04.01: Searching: Offline Behaviour]  
+[UC04.01: Searching: Specify Search Terms](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/US-04.01.01-Specify-Search-Terms)    
 [UC04.02: Searching: Offline Behaviour]  
 [UC05.01: Bidding: Offline Behaviour]  
 [UC05.02: Bidding: Offline Behaviour]  
