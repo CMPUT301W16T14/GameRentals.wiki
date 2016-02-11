@@ -19,5 +19,5 @@
 [UC05.07: Bidding: Offline Behaviour]  
 [UC06.01: Borrowing: Offline Behaviour]  
 [UC06.02: Borrowing: Offline Behaviour]  
-[UC07.01: Returning: Owner Item Being Returned](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-07.01.01-Returned-Item)    
+[UC07.01: Returning: Owner's Item Being Returned](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-07.01.01-Returned-Item)    
 [UC08.01: Offline Behaviour: Offline Behaviour](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC08.01-Offline-Behaviour)
