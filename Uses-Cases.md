@@ -4,3 +4,4 @@
 [UC01.03: Owner View Selected Game](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC01.03-Owner-View-Selected-Game)  
 [UC01.04: Owner Edit Game](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC01.04-Owner-Edit-Game)  
 [UC01.05: Owner Delete Game From List](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC01.05-Owner-Delete-Game-From-List)  
+[UC04.01: Specify Search Terms](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/US-04.01.01-Specify-Search-Terms)
