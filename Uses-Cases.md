@@ -15,7 +15,7 @@
 [UC05.03: Bidding: Offline Behaviour]  
 [UC05.04: Bidding: Offline Behaviour]  
 [UC05.05: Bidding: Offline Behaviour]  
-[UC05.06: Bidding: Offline Behaviour]  
+[UC05.06: Bidding: Accepting Bid Offer](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC05.06-Accepting-Bid-Offer)  
 [UC05.07: Bidding: Rejecting Bid Offer](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.07-Owner-Rejecting-Bid-Offer)  
 [UC06.01: Borrowing: Offline Behaviour]  
 [UC06.02: Borrowing: Offline Behaviour]  
