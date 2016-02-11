@@ -38,7 +38,7 @@ As an owner, I want to set a borrowed thing to be available when it is returned.
 
 ***
 
-**User Stories to complete by Project Part 5(April 4)**  
+**User Stories to complete by Project Part 5 (April 4)**  
 
 ***
 **US 01.03.01**  
