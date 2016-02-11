@@ -1,4 +1,4 @@
-US 05.02.01
+UC 05.02.01
 Use Case Name: ViewListOfBiddedGames
 Participating Actors:borrwer
 Goal: View a list of things I have bidded on that are pending, each thing with its description, owner username, and my bid.
