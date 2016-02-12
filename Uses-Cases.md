@@ -11,7 +11,7 @@
 [UC04.01: Searching: Specify Search Terms](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-04.01.01-Specify-Search-Terms)    
 [UC04.02: Searching: Search Results](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-04.02.01-Search-Results)  
 [UC05.01: Bidding: Bid For Available Game](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.01.01)  
-[UC05.02: Bidding: View List Of Bidded Games](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.02.01)  
+[UC05.02: Bidding: View List Of Bidded Games](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.02.01-View-List-Of-Bidded-Games)  
 [UC05.03: Bidding: Bid Offer Notification](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.03.01-Bid-Offer-Notification)  
 [UC05.04: Bidding: View List Of My Games With Bids](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.04.01-View-List-Of-My-Games-With-Bids)  
 [UC05.05: Bidding: View Game with Bids Offered](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.05.01-View-Game-with-Bids-Offered)   
