@@ -6,6 +6,7 @@
 **Borrowed:** an item has the borrowed status if it is currently being borrowed by a user.  
 **Bids:** The user(that is logged in) is offering a bid to the owner the item. (monetary rate of bids: $/hr)    
 **Bid Offer(ed):** What the user(that is logged in) is being offered for their items that they own. (monetary rate of bids: $/hr)   
+**Game:** For our application refers to video games  
 
 **Similar products:**  
 [Ebay Mobile App](http://mobile.ebay.ca/) - Similar, but used for purchasing instead of borrowing items  
