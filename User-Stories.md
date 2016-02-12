@@ -13,7 +13,7 @@ As an owner, I want to delete a thing in my things.
 ###### **Status**    
 US 02.01.01  
 As an owner or borrower, I want a thing to have a status of one of: available, bidded, or borrowed.  
-User profile  
+###### **User profile**    
 US 03.01.01  
 As a user, I want a profile with a unique username and my contact information.  
 US 03.02.01  
