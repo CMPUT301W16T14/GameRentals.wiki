@@ -5,7 +5,7 @@
 [UC01.04: Things: Owner Edit Game](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC01.04-Owner-Edit-Game)  
 [UC01.05: Things: Owner Delete Game From List](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC01.05-Owner-Delete-Game-From-List)   
 [UC02.01: Status: Game Status](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/US02.01.01-SeeStatus)    
-[UC03.01: User Profile: Offline Behaviour](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/US-03.01.01-Add-Profile)   
+[UC03.01: User Profile: Adding Profile](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/US-03.01.01-Add-Profile)   
 [UC03.02: User Profile: Offline Behaviour](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/US-03.02.01-Edit-Profile)   
 [UC03.03: User Profile: Offline Behaviour](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/US-03.03.01-View-Profile)  
 [UC04.01: Searching: Specify Search Terms](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-04.01.01-Specify-Search-Terms)    
