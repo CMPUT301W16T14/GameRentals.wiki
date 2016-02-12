@@ -14,7 +14,7 @@
 [UC05.02: Bidding: View List Of Bidded Games](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.02.01)  
 [UC05.03: Bidding: Bid Offer Notification](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.03.01)  
 [UC05.04: Bidding: View List Of My Games With Bids](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.04.01)  
-[UC05.05: Bidding: View Bid Offered On My Game](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.05.01)   
+[UC05.05: Bidding: View Game with Bids Offered](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.05.01)   
 [UC05.06: Bidding: Accepting Bid Offer](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC05.06-Accepting-Bid-Offer)  
 [UC05.07: Bidding: Rejecting Bid Offer](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-05.07-Owner-Rejecting-Bid-Offer)  
 [UC06.01: Borrowing: View Games Borrowed](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UC-06.01.01-View-Games-Borrowed)  
