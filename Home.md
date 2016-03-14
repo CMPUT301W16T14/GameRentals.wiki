@@ -5,4 +5,4 @@
 [Glossary and Information Sources](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/Glossary-and-Information-Sources)  
 [UML Diagram](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UML-Diagram)  
 [License](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/License)  
-
+[Team Meetings](https://github.com/CMPUT301W16T14/GameRentals/wiki/Team-Meetings)
