@@ -21,7 +21,7 @@ _Margaret_
 Work Done: Worked with Connor on myItems, elastic search for user, layouts, part of biddings    
 New Goal: Finish User Controller and biddings, store users      
 
-TA Suggestions/Tips:  
+TA Suggestions/Tips:
 - start test data     
 - make a script     
 - reminder to fix things from previous feedback   
