@@ -10,7 +10,7 @@ Note: Will be away March 12th, 2016
     
 _Janice_      
 Work Done: Login Activity, added new User Stories/Use Cases     
-New Goal: Fix UML (TA feedback), add documentation (Team meetings, new release plan), work on offline behaviour
+New Goal: Fix UML (TA feedback), add documentation (Team meetings, new release plan), work on offline behaviour    
 Note: Had midterms March 8th, 9th, 2016 that caused delay of work    
        
 _Qi_      
