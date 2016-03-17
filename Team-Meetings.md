@@ -1,5 +1,4 @@
 **Date: March 10th, 2016**   
-
 _Connor_   
 Work Done: Games List Display    
 New Goal: Status, sorting list, adding games     
