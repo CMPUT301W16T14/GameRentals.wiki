@@ -30,23 +30,24 @@ TA Suggestions/Tips:
 
 **Date: March 17th, 2016**  
 _Connor_   
-Work Done:       
-New Goal:       
+Work Done: Finished adding games, editing with Margaret on elastic search, return games that are borrowed, test cases, removing games       
+New Goal: Finish removing games, editing games, pending...      
     
 _Austin_     
-Work Done:     
-New Goal:      
+Work Done: Finish search function, seeing borrow    
+New Goal: Work on geo location and use and test cases for location     
 Note:      
     
 _Janice_      
-Work Done: Login Activity, added new User Stories/Use Cases       
+Work Done: Login Activity, added new User Stories/Use Cases, TA feedback       
 New Goal: Finish offline behaviour and do photographs for myItems     
 Note: Have fundraiser on March 22-23, 2016.       
        
 _Qi_      
-Work Done:        
-New Goal:        
+Work Done: Finished action bars and profiles, linked profile page to main activity       
+New Goal: Make new user when logging in     
      
 _Margaret_     
-Work Done:       
-New Goal:        
+Work Done: 6 user test cases for bidding, elasticsearch for user and controllers      
+New Goal: finish elasticsearch for user and controllers, last user case for bids        
+Note: Not feeling well. 
