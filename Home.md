@@ -6,5 +6,5 @@
 [Glossary and Information Sources](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/Glossary-and-Information-Sources)  
 [UML Diagram](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UML-Diagram)  
 [License](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/License)  
-[Team Meetings](https://github.com/CMPUT301W16T14/GameRentals/wiki/Team-Meetings)
+[Team Meetings](https://github.com/CMPUT301W16T14/GameRentals/wiki/Team-Meetings)    
 [Release Plan 2 Schedule](https://github.com/CMPUT301W16T14/GameRentals/wiki/Project-Part-5-Schedule)
