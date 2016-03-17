@@ -29,4 +29,25 @@ TA Suggestions/Tips:
 
 ***
 
-**Date: March 10th, 2016**  
+**Date: March 17th, 2016**  
+_Connor_   
+Work Done:      
+New Goal:       
+    
+_Austin_     
+Work Done:     
+New Goal:      
+Note:      
+    
+_Janice_      
+Work Done:        
+New Goal:      
+Note:       
+       
+_Qi_      
+Work Done:        
+New Goal:        
+     
+_Margaret_     
+Work Done:       
+New Goal:        
