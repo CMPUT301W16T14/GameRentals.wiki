@@ -31,7 +31,7 @@ TA Suggestions/Tips:
 
 **Date: March 17th, 2016**  
 _Connor_   
-Work Done:      
+Work Done:       
 New Goal:       
     
 _Austin_     
@@ -40,9 +40,9 @@ New Goal:
 Note:      
     
 _Janice_      
-Work Done:        
-New Goal:      
-Note:       
+Work Done: Login Activity, added new User Stories/Use Cases       
+New Goal: Finish offline behaviour and do photographs for myItems     
+Note: Have fundraiser on March 22-23, 2016.       
        
 _Qi_      
 Work Done:        
