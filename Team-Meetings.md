@@ -40,7 +40,7 @@ Note:
     
 _Janice_      
 Work Done: Login Activity, added new User Stories/Use Cases, TA feedback       
-New Goal: Finish offline behaviour and do photographs for myItems     
+New Goal: Finish offline behaviour and do photographs for myItems, merge login     
 Note: Have fundraiser on March 22-23, 2016.       
        
 _Qi_      
@@ -50,4 +50,11 @@ New Goal: Make new user when logging in
 _Margaret_     
 Work Done: 6 user test cases for bidding, elasticsearch for user and controllers      
 New Goal: finish elasticsearch for user and controllers, last user case for bids        
-Note: Not feeling well. 
+Note: Not feeling well.    
+
+Demo App to TA   
+
+TA Suggestions   
+- rather than having a list of games in the user, can use a new list of references saving and time and space
+
+TA Feedback   
