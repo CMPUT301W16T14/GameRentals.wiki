@@ -1,4 +1,6 @@
 **Date: March 10th, 2016**   
+***
+
 _Connor_   
 Work Done: Games List Display    
 New Goal: Status, sorting list, adding games     
@@ -25,3 +27,5 @@ TA Suggestions/Tips:
 - start test data     
 - make a script     
 - reminder to fix things from previous feedback   
+
+**Date: March 10th, 2016**  
