@@ -65,8 +65,8 @@ TA Feedback
 - went over certain functions of app that need more attention     
 - addressed current issues of app     
 - talked about WOW feature, sent email to TA for approval    
-Austin: check out the geolocation   
-Janice: fix the login and finish offline behaviour requirements, update UML   
-Connor: Clickable user profile 
-Margaret: finishing bidding, borrow requirements
-Qi: finish off the all photo requirements    
+_Austin_: check out the geolocation   
+_Janice_: fix the login and finish offline behaviour requirements, update UML   
+_Connor_: Clickable user profile 
+_Margaret_: finishing bidding, borrow requirements, setting up database
+_Qi_: finish off the all photo requirements    
