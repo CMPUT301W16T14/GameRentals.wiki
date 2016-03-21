@@ -64,3 +64,4 @@ TA Feedback
 - went through issues any team members are having     
 - went over certain functions of app that need more attention     
 - addressed current issues of app     
+- talked about WOW feature    
