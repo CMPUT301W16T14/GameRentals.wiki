@@ -66,7 +66,7 @@ TA Feedback
 - addressed current issues of app     
 - talked about WOW feature, sent email to TA for approval    
 Austin: check out the geolocation   
-Janice: fix the login and finish offline behaviour requirements   
-Connor: 
-Margaret: 
+Janice: fix the login and finish offline behaviour requirements, update UML   
+Connor: Clickable user profile 
+Margaret: finishing bidding, borrow requirements
 Qi: finish off the all photo requirements    
