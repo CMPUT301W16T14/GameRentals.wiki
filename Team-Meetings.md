@@ -64,4 +64,9 @@ TA Feedback
 - went through issues any team members are having     
 - went over certain functions of app that need more attention     
 - addressed current issues of app     
-- talked about WOW feature    
+- talked about WOW feature, sent email to TA for approval    
+Austin: check out the geolocation   
+Janice: fix the login and finish offline behaviour requirements   
+Connor: 
+Margaret: 
+Qi: finish off the all photo requirements    
