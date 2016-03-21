@@ -68,5 +68,5 @@ TA Feedback
 _Austin_: check out the geolocation   
 _Janice_: fix the login and finish offline behaviour requirements, update UML   
 _Connor_: Clickable user profile 
-_Margaret_: finishing bidding, borrow requirements, setting up database
+_Margaret_: finishing bidding, borrow requirements, setting up database     
 _Qi_: finish off the all photo requirements    
