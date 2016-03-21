@@ -59,5 +59,9 @@ TA Suggestions
 
 TA Feedback   
 
-***
+***   
 **Date: March 21th, 2016**  
+- went through issues any team members are having
+- went over certain functions of app that need more attention
+- addressed current issues of app
+- 
