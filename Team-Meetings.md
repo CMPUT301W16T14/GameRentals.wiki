@@ -67,6 +67,19 @@ TA Feedback
 - talked about WOW feature, sent email to TA for approval    
 _Austin_: check out the geolocation   
 _Janice_: fix the login and finish offline behaviour requirements, update UML   
-_Connor_: Clickable user profile 
+_Connor_: Clickable user profile    
 _Margaret_: finishing bidding, borrow requirements, setting up database     
 _Qi_: finish off the all photo requirements    
+
+***   
+**Date: March 24th, 2016**  
+_Qi_: MISSING    
+_Connor_: Changed data structure so users have list of references (addressed TA's suggestion), adding, editing, deleting and update now works properly on server   
+_Janice_: Nothing because of constraint (fundraiser previously noted)   
+_Austin_: Working on tutorial for linking app to android project, learned to link gradle and add dependency, wants to continue current progress    
+_Margaret_: fixing bidList   
+- discussed in more detail which WOW factor we want to do (Pros and Cons)  
+- decided on #5      
+
+TA Comments:    
+- start with notification in terms for the WOW feature, then if possible add on other stuff discussed in email   
