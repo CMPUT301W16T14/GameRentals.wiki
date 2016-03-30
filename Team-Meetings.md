@@ -82,4 +82,9 @@ _Margaret_: fixing bidList
 - decided on #5      
 
 TA Comments:    
-- start with notification in terms for the WOW feature, then if possible add on other stuff discussed in email   
+- start with notification in terms for the WOW feature, then if possible add on other stuff discussed in email     
+
+***   
+**Date: March 30th, 2016**    
+Skype Conference Call
+
