@@ -3,7 +3,8 @@
 [User Interface Mockup and Storyboard](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/Storyboard-UI-Mockup)      
 [Glossary and Information Sources](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/Glossary-and-Information-Sources)  
 [UML Diagram](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UML-Diagram)  
-[License](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/License)      
+[License](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/License)    
+[Methods of Communication]: https://github.com/CMPUT301W16T14/GameRentals/wiki/_new      
 [References](https://github.com/CMPUT301W16T14/GameRentals/wiki/References)    
 [Release Plan 1.1](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/Initial-Release-Plan)   
 [Release Plan 1.2](https://github.com/CMPUT301W16T14/GameRentals/wiki/Release-Plan-2.0)     
