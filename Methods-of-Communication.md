@@ -1,5 +1,5 @@
 - weChat: application that allows group chats    
 - Trello: to do list/checklist styled organizer    
-- email    
+- email: used to communicate with the TA    
 - gitHub    
 - Skype: used when meetings are necessary but member(s) cannot attend physically
