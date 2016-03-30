@@ -4,7 +4,7 @@
 [Glossary and Information Sources](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/Glossary-and-Information-Sources)  
 [UML Diagram](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/UML-Diagram)  
 [License](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/License)    
-[Methods of Communication](https://github.com/CMPUT301W16T14/GameRentals/wiki/_new)      
+[Methods of Communication](https://github.com/CMPUT301W16T14/GameRentals/wiki/Methods-of-Communication)      
 [References](https://github.com/CMPUT301W16T14/GameRentals/wiki/References)    
 [Release Plan 1.1](https://github.com/CMPUT301W16T14/BorrowStuff/wiki/Initial-Release-Plan)   
 [Release Plan 1.2](https://github.com/CMPUT301W16T14/GameRentals/wiki/Release-Plan-2.0)     
