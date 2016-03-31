@@ -94,4 +94,12 @@ Discussion: went over TA's feedbacks and items that needed to be fixed (coding, 
 
 ***   
 **Date: March 31th, 2016** 
+_Margaret_: MISSING
+_Austin_: working on geolocation, talked about struggles with API
+_Qi_:
+_Connor_:
+_Janice_:
 
+Group meeting: Saturday, April 2 and Sunday April 3  
+Have at least 1 test case for each user case.
+expresso
