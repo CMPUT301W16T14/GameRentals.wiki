@@ -86,10 +86,10 @@ TA Comments:
 
 ***   
 **Date: March 30th, 2016**    
-Skype Conference Call    
-_Margaret_: MISSING (finishing other assignment)
-_Austin_: MISSING (couldn't connect)
-Discussion: went over TA's feedbacks and items that needed to be fixed (coding, cohesiveness, communication) and planning future meetings.
+Skype Conference Call      
+_Margaret_: MISSING (finishing other assignment)    
+_Austin_: MISSING (couldn't connect)    
+Discussion: went over TA's feedbacks and items that needed to be fixed (coding, cohesiveness, communication) and planning future meetings.    
 
 
 ***   
