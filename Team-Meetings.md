@@ -103,3 +103,8 @@ _Janice_:
 Group meeting: Saturday, April 2 and Sunday April 3  
 Have at least 1 test case for each user case.
 expresso
+
+***   
+**Date: April 1, 2016**   
+Meeting goal: merge as much finished and working work as possible to have a new updated version to work on.
+
