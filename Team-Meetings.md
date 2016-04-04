@@ -106,5 +106,8 @@ expresso
 
 ***   
 **Date: April 1, 2016**   
-Meeting goal: merge as much finished and working work as possible to have a new updated version to work on.
+Meeting in Lab.    
+Meeting goal: merge as much finished and working code as possible to have a new updated version to work on.     
+- went over requirements to see what needed to be finished and debugged.    
+- went over weekend schedule. Decided on Skype meeting to save commute time.         
 
