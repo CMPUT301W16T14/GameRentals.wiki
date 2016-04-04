@@ -111,3 +111,13 @@ Meeting goal: merge as much finished and working code as possible to have a new 
 - went over requirements to see what needed to be finished and debugged.    
 - went over weekend schedule. Decided on Skype meeting to save commute time.         
 
+***   
+**Date: April 3, 2016**   
+Skype Conference Call      
+- went over progress
+- asked questions about coding that needed to be integrated
+
+***   
+**Date: April 4, 2016**      
+Meeting in Lab.     
+- Final merge and testing.     
