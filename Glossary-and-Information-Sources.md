@@ -1,5 +1,5 @@
 **User:** a person using the application.    
-**currentUser:** the user that is logged in. The games in myGames belongs to the currentUser, the games in borrowed are being borrowed by the currentUser and the bids in bid are offered by the currentUser.    
+**Current User:** the user that is logged in. The games in myGames belongs to the Current User, the games in borrowed are being borrowed by the Current User and the bids in bid are offered by the Current User.    
 **Owner:** the user who owns the game.    
 **Borrower:** the user who is borrowing a game item.     
 **Available:** a game has an available status if it is available to be borrowed or bidded on.  
