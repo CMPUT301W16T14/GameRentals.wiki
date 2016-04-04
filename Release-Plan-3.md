@@ -38,6 +38,7 @@ The checklist consists of all the functions and options the user can test out.
 
 ***  
 - meeting with users to discuss feedback
+- discuss what they did like, what they didn't like, suggestions, difficulty in using app, etc.
 
 ***
 
