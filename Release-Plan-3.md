@@ -8,7 +8,7 @@ As an owner, I want to define new things while offline, and push the additions o
 **US 11.01.01**  
 As a user, I want to sent messages to other users.     
 **US 11.02.01**  
-As a user, I want to receive messages from other users. 
+As a user, I want to receive messages from other users.     
 **US 12.01.01**  
 As a borrower, I want to rate the game.     
 
