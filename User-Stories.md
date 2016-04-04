@@ -65,7 +65,7 @@ US 10.01.01 (added 2016-02-29)
 As an owner, I want to specify a geo location on a map of where to receive a thing when I accept a bid on the thing.     
 US 10.02.01 (added 2016-02-29)
 As a borrower, I want to view the geo location of where to receive a thing I will be borrowing.      
-###### **WOW Factor: Messages**    
+###### **Messages**    
 US 11.01.01 (added 2016-02-29)
 As a user, I want to send messages to other users.     
 US 11.02.01 (added 2016-02-29)
