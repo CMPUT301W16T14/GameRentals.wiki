@@ -4,7 +4,7 @@
 
 ***   
 **US 08.01.01**    
-As an owner, I want to define new things while offline, and push the additions once I get connectivity.
+As an owner, I want to define new things while offline, and push the additions once I get connectivity.     
 **US 11.01.01**  
 As a user, I want to sent messages to other users.     
 **US 11.02.01**  
