@@ -28,4 +28,4 @@
 [UC10.01: Location: Dropoff Location (Owner)](https://github.com/CMPUT301W16T14/GameRentals/wiki/UC-10.01.01-Dropoff-Location)   
 [UC10.02: Location: Pickup Location (Borrower)](https://github.com/CMPUT301W16T14/GameRentals/wiki/UC-10.02.01-Pickup-Location)      
 [UC11.01: WOW: Sending Messages](https://github.com/CMPUT301W16T14/GameRentals/wiki/UC-11.01-Sending-Messages)             
-[UC11.02: WOW: Receive Messages]
+[UC11.02: WOW: Receive Messages](https://github.com/CMPUT301W16T14/GameRentals/wiki/UC-11.02-Receiving-Messages)
