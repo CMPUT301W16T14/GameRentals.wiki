@@ -1,1 +1,1 @@
-JESTclient: 
+JESTclient: https://github.com/searchbox-io/Jest/blob/master/jest/README.md
