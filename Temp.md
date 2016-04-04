@@ -1,6 +1,3 @@
-US 03.01.01
-As a user, I want a profile with a unique username and my contact information.   
-   
 US 04.02.01
 As a borrower, I want search results to show each thing not currently borrowed with its description, owner username, and status.    // own games should not show up, button to go back to previous menu
 
