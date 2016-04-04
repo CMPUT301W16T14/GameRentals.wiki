@@ -3,6 +3,15 @@
 JEST is used to integrate our application with ElasticSearch.     
 JESTclient: https://github.com/searchbox-io/Jest/blob/master/jest/README.md     
 
+osmdroid is a (almost) full/free replacement for Android's MapView (v1 API) class. It also includes a modular tile provider system with support for numerous online and offline tile sources and overlay support with built-in overlays for plotting icons, tracking location, and drawing shapes.
+osmdroid: https://github.com/osmdroid/osmdroid/wiki
+
+This "OSMBonusPack" library complements osmdroid with (very) useful classes:
+OSMBonusPack: https://github.com/MKergall/osmbonuspack/wiki
+
+Team 1 App is an app created for CMPUT301W15. Significant portions of the OSMDroidMapActivity.java were used in LocationActivity.
+Team 1 App: https://github.com/CMPUT301W15T01/Team1Project
+
 ***
 
 ### [JEST](https://github.com/searchbox-io/Jest/tree/es_1.0)
