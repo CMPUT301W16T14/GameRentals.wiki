@@ -25,3 +25,25 @@ As a borrower, I want to rate the game.
 ***  
 - 15 selected users will be testing out app for 15 days.       
  
+***
+
+**Trial Run Feedback Meeting June 20**     
+
+***  
+- meeting with users to discuss feedback
+
+***
+
+**Updating Version 2**     
+
+***  
+- meeting July 1 with developers to talk about feedback from guest users.     
+- implement release planning schedule.       
+
+***
+
+**Version 2 Deadline September 20**     
+
+***  
+- Version 2 deadline.     
+- meeting to go through new version.    
