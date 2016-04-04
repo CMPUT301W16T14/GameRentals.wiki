@@ -17,7 +17,13 @@ As a borrower, I want to rate the game.
 **Improve UI to complete by May 1**  
 
 ***  
+***
 
+**Checklist for Trial Run Deadline**  
+
+***  
+- create a checklist for the guest users that will be doing the trial for the app.     
+The checklist consists of all the functions and options the user can test out.
 ***
 
 **Trial Run App with guest users from June 1-15**     
