@@ -10,4 +10,5 @@
 [Release Plan 1.2](https://github.com/CMPUT301W16T14/GameRentals/wiki/Release-Plan-2.0)     
 [Release Plan 2 Schedule](https://github.com/CMPUT301W16T14/GameRentals/wiki/Project-Part-5-Schedule)  
 [Release Plan 3](https://github.com/CMPUT301W16T14/GameRentals/wiki/Release-Plan-3)   
-[Team Meetings](https://github.com/CMPUT301W16T14/GameRentals/wiki/Team-Meetings)     
+[Team Meetings](https://github.com/CMPUT301W16T14/GameRentals/wiki/Team-Meetings)
+[Video Demo Version 0.1](https://github.com/CMPUT301W16T14/GameRentals/wiki/Video-Demo-4.4)     
